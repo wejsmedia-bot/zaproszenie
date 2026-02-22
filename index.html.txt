@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Zaproszenie</title>
+
+<style>
+    body {
+        margin: 0;
+        background: #ffffff;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+    }
+
+    .wrapper {
+        width: 100%;
+        max-width: 1200px;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+</style>
+</head>
+
+<body>
+<div class="wrapper">
+    <img src="zaproszenie.jpg" alt="Zaproszenie">
+</div>
+</body>
+</html>
